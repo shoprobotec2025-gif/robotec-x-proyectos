@@ -2,44 +2,54 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>27 Panel remoto de ventilación</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="estilos.css"></head><body>
 <header class="band top"><div class="wrap">
-<nav class="crumb"><a href="index.html">← Todos los proyectos</a><span>Proyecto 27 de 33</span></nav>
-<div class="head"><span class="num">27</span><h1>Panel remoto de ventilación</h1></div>
+<a class="volver" href="index.html">← Todos los proyectos</a>
+<div class="titulo"><span class="num">27</span><h1>Panel remoto de ventilación</h1></div>
 <p class="lead">Un panel para controlar la ventilación a distancia.</p>
-<div class="tags"><span class="tag n3">Avanzado</span><span class="tag">6 módulos</span><span class="tag">Bluetooth</span></div>
+<div class="tags"><span class="n3">Avanzado</span><span>6 módulos</span><span>Bluetooth</span></div>
 </div></header>
 <main>
-<section class="band"><div class="wrap montaje">
-<div><div class="mapa" role="img" aria-label="Mapa de conexiones de la tarjeta AT-RX22">
-<p class="lado">Parte trasera de la tarjeta</p>
-<div class="fila arriba"><div class="slot"><figure class="mod" style="--c:var(--C2)"><img src="assets/m/buzzer.jpg" alt="Buzzer" loading="lazy"><figcaption><b>Buzzer</b><span class="rol">Emite sonidos y tonos</span><span class="pin">C2</span></figcaption></figure><div class="cable" style="--c:var(--C2)"></div></div><div class="slot"><figure class="mod" style="--c:var(--L4)"><img src="assets/m/bt.jpg" alt="Bluetooth" loading="lazy"><figcaption><b>Bluetooth</b><span class="rol">Envía y recibe datos del celular</span><span class="pin">L4</span></figcaption></figure><div class="cable" style="--c:var(--L4)"></div></div><div class="slot"><figure class="mod" style="--c:var(--L3)"><img src="assets/m/relay.jpg" alt="Relevador" loading="lazy"><figcaption><b>Relevador</b><span class="rol">Enciende o apaga un circuito externo</span><span class="pin">L3</span></figcaption></figure><div class="cable" style="--c:var(--L3)"></div></div></div>
-<div class="placa"><div class="fila"><div class="socket on" style="--c:var(--C2)"><i></i><span>C2</span><small>3.3 V</small></div><div class="socket on" style="--c:var(--L4)"><i></i><span>L4</span><small>3.3 V y 5 V</small></div><div class="socket on" style="--c:var(--L3)"><i></i><span>L3</span><small>3.3 V</small></div></div>
+<section class="band"><div class="wrap conexiones">
+<div class="mapa" id="mapa" role="img" aria-label="Mapa de conexiones de la tarjeta AT-RX22">
+<p class="lado">Parte trasera</p>
+<div class="fila arriba"><div class="slot out" data-p="C2" style="--c:var(--C2);--d:0.90s"><figure class="mod"><img src="assets/m/buzzer.jpg" alt="Buzzer"><figcaption><b>Buzzer</b><br><span class="pin">C2</span></figcaption></figure><div class="cable"></div></div><div class="slot in" data-p="L4" style="--c:var(--L4);--d:0.54s"><figure class="mod"><img src="assets/m/bt.jpg" alt="Bluetooth"><figcaption><b>Bluetooth</b><br><span class="pin">L4</span></figcaption></figure><div class="cable"></div></div><div class="slot out" data-p="L3" style="--c:var(--L3);--d:0.36s"><figure class="mod"><img src="assets/m/relay.jpg" alt="Relevador"><figcaption><b>Relevador</b><br><span class="pin">L3</span></figcaption></figure><div class="cable"></div></div></div>
+<div class="placa"><div class="fila"><div class="socket on" style="--c:var(--C2);--d:0.90s"><i></i><span>C2</span></div><div class="socket on" style="--c:var(--L4);--d:0.54s"><i></i><span>L4</span></div><div class="socket on" style="--c:var(--L3);--d:0.36s"><i></i><span>L3</span></div></div>
 <div class="logo"><span class="led"></span><span>ROBOTEC X</span><span class="sw"></span></div>
-<div class="fila"><div class="socket on" style="--c:var(--C1)"><span>C1</span><small>5 V</small><i></i></div><div class="socket on" style="--c:var(--L1)"><span>L1</span><small>3.3 V</small><i></i></div><div class="socket on" style="--c:var(--L2)"><span>L2</span><small>3.3 V</small><i></i></div></div></div>
-<div class="fila abajo"><div class="slot"><div class="cable" style="--c:var(--C1)"></div><figure class="mod" style="--c:var(--C1)"><img src="assets/m/rgb.jpg" alt="LED RGB" loading="lazy"><figcaption><b>LED RGB</b><span class="rol">Luz de colores: rojo, verde y azul</span><span class="pin">C1</span></figcaption></figure></div><div class="slot"><div class="cable" style="--c:var(--L1)"></div><figure class="mod" style="--c:var(--L1)"><img src="assets/m/motor.jpg" alt="Motor DC" loading="lazy"><figcaption><b>Motor DC</b><span class="rol">Movimiento giratorio con sentido de giro</span><span class="pin">L1</span></figcaption></figure></div><div class="slot"><div class="cable" style="--c:var(--L2)"></div><figure class="mod" style="--c:var(--L2)"><img src="assets/m/dht.jpg" alt="Sensor de temperatura" loading="lazy"><figcaption><b>Sensor de temperatura</b><span class="rol">Mide temperatura y humedad del ambiente</span><span class="pin">L2</span></figcaption></figure></div></div>
-<p class="lado">Parte frontal de la tarjeta (C1 · L1 · L2)</p></div></div>
-<div class="sec"><h2>Arma el circuito</h2><ol class="pasos"><li style="--c:var(--L1)"><span class="k">1</span><img src="assets/m/motor.jpg" alt="" loading="lazy"><p>Conecta el <b>Motor DC</b> al puerto <span class="puerto">L1</span>.<span class="det">Motor A del driver · GPIO 17, 5, 18 · fuente de motores</span></p></li><li style="--c:var(--L2)"><span class="k">2</span><img src="assets/m/dht.jpg" alt="" loading="lazy"><p>Coloca la <b>placa 3PIN</b> en el <b>Sensor de temperatura</b> y conéctalo al puerto <span class="puerto">L2</span>.<span class="det">GPIO 2 · 3.3V</span></p></li><li style="--c:var(--L3)"><span class="k">3</span><img src="assets/m/relay.jpg" alt="" loading="lazy"><p>Coloca la <b>placa del relevador</b> en el <b>Relevador</b> y conéctalo al puerto <span class="puerto">L3</span>.<span class="det">GPIO 32 · 3.3V</span></p></li><li style="--c:var(--L4)"><span class="k">4</span><img src="assets/m/bt.jpg" alt="" loading="lazy"><p>Coloca la <b>placa Bluetooth</b> en el <b>Bluetooth</b> y conéctalo al puerto <span class="puerto">L4</span>.<span class="det">GPIO 1, 3 · 5V</span></p></li><li style="--c:var(--C1)"><span class="k">5</span><img src="assets/m/rgb.jpg" alt="" loading="lazy"><p>Coloca la <b>placa RGB</b> en el <b>LED RGB</b> y conéctalo al puerto <span class="puerto">C1</span>.<span class="det">GPIO 14, 26, 27 · sin alimentación aparte</span></p></li><li style="--c:var(--C2)"><span class="k">6</span><img src="assets/m/buzzer.jpg" alt="" loading="lazy"><p>Coloca la <b>placa 3PIN</b> en el <b>Buzzer</b> y conéctalo al puerto <span class="puerto">C2</span>.<span class="det">GPIO 4 · 3.3V</span></p></li><li class="ok" style="--c:var(--blue)"><span class="k">7</span><img src="assets/placa.jpg" alt="" loading="lazy"><p>Revisa que cada cable esté en su puerto y <b>deja el botón de encendido apagado</b> mientras cargas el código por USB.</p></li></ol></div>
-</div></section>
-<section class="band" style="padding-top:0"><div class="wrap sec">
+<div class="fila"><div class="socket on" style="--c:var(--C1);--d:0.72s"><span>C1</span><i></i></div><div class="socket on" style="--c:var(--L1);--d:0.00s"><span>L1</span><i></i></div><div class="socket on" style="--c:var(--L2);--d:0.18s"><span>L2</span><i></i></div></div></div>
+<div class="fila abajo"><div class="slot out" data-p="C1" style="--c:var(--C1);--d:0.72s"><div class="cable"></div><figure class="mod"><img src="assets/m/rgb.jpg" alt="LED RGB"><figcaption><b>LED RGB</b><br><span class="pin">C1</span></figcaption></figure></div><div class="slot out" data-p="L1" style="--c:var(--L1);--d:0.00s"><div class="cable"></div><figure class="mod"><img src="assets/m/motor.jpg" alt="Motor DC"><figcaption><b>Motor DC</b><br><span class="pin">L1</span></figcaption></figure></div><div class="slot in" data-p="L2" style="--c:var(--L2);--d:0.18s"><div class="cable"></div><figure class="mod"><img src="assets/m/dht.jpg" alt="Sensor de temperatura"><figcaption><b>Sensor de temperatura</b><br><span class="pin">L2</span></figcaption></figure></div></div>
+<p class="lado">Parte frontal</p></div>
+<div><h2>Conecta los módulos</h2>
+<p class="sub">Cada color es un cable. Pasa el cursor por un paso para ver su módulo.</p>
+<ol class="pasos"><li tabindex="0" data-p="L1" style="--c:var(--L1);--d:0.10s"><div><b>Motor DC</b><small>Conexión directa al driver de motores</small></div><span class="pill">L1</span></li><li tabindex="0" data-p="L2" style="--c:var(--L2);--d:0.18s"><div><b>Sensor de temperatura</b><small>Con la placa 3PIN</small></div><span class="pill">L2</span></li><li tabindex="0" data-p="L3" style="--c:var(--L3);--d:0.26s"><div><b>Relevador</b><small>Con la placa del relevador</small></div><span class="pill">L3</span></li><li tabindex="0" data-p="L4" style="--c:var(--L4);--d:0.34s"><div><b>Bluetooth</b><small>Con la placa Bluetooth</small></div><span class="pill">L4</span></li><li tabindex="0" data-p="C1" style="--c:var(--C1);--d:0.42s"><div><b>LED RGB</b><small>Con la placa RGB</small></div><span class="pill">C1</span></li><li tabindex="0" data-p="C2" style="--c:var(--C2);--d:0.50s"><div><b>Buzzer</b><small>Con la placa 3PIN</small></div><span class="pill">C2</span></li></ol>
+<p class="aviso">Carga el código con el botón de encendido apagado. Nunca uses el USB y el botón a la vez.</p>
+</div></div></section>
+<section class="band azul"><div class="wrap">
 <h2>¿Cómo funciona?</h2>
-<p style="margin:0;max-width:70ch">Controlar ventilador y relevador a distancia con indicación RGB de temperatura.</p>
+<p class="sub">Controlar ventilador y relevador a distancia con indicación RGB de temperatura.</p>
 <div class="flujo">
 <div class="caja"><h3>Entradas</h3><div class="chips"><span class="chip" style="--c:var(--L2)"><img src="assets/m/dht.jpg" alt="">Sensor de temperatura</span><span class="chip" style="--c:var(--L4)"><img src="assets/m/bt.jpg" alt="">Bluetooth</span></div></div>
-<div class="flecha" aria-hidden="true">→</div>
-<div class="cerebro"><b>AT-RX22</b><span>El cerebro ESP32 lee las entradas y decide</span></div>
-<div class="flecha" aria-hidden="true">→</div>
+<div class="flecha" aria-hidden="true"></div>
+<div class="cerebro"><b>AT-RX22</b><span>Lee y decide</span></div>
+<div class="flecha" aria-hidden="true"></div>
 <div class="caja"><h3>Salidas</h3><div class="chips"><span class="chip" style="--c:var(--L1)"><img src="assets/m/motor.jpg" alt="">Motor DC</span><span class="chip" style="--c:var(--L3)"><img src="assets/m/relay.jpg" alt="">Relevador</span><span class="chip" style="--c:var(--C1)"><img src="assets/m/rgb.jpg" alt="">LED RGB</span><span class="chip" style="--c:var(--C2)"><img src="assets/m/buzzer.jpg" alt="">Buzzer</span></div></div>
 </div></div></section>
-<section class="band" style="padding-top:0"><div class="wrap info">
-<div class="card"><h3>Pruébalo</h3><ol><li>Carga el programa <b>27_Panel_remoto_de_ventilacion.ino</b> con la tarjeta <b>ESP32 Dev Module</b>.</li><li>Desconecta el USB y enciende la tarjeta con su botón. Nunca uses los dos a la vez.</li><li>Envía <kbd>A</kbd> por el monitor serie para activar motores, servo, relevador, láser y sonido; <kbd>P</kbd> los detiene.</li><li>Empareja el celular con el módulo Bluetooth y usa una app de terminal Bluetooth a 9600 baudios.</li></ol></div>
-<div class="card"><h3>Controles</h3><ul><li><kbd>F</kbd> ventilador encendido; <kbd>O</kbd> apagado; <kbd>1</kbd> alterna relevador; <kbd>H</kbd> sonido.</li></ul></div>
-<div class="card reto"><h3>Reto</h3><p style="margin:0">Haz que el color RGB cambie gradualmente con la temperatura.</p></div>
-</div></section>
-<section class="band" style="padding-top:0"><div class="wrap sec">
-<details><summary>Notas técnicas para el docente</summary>
+<section class="band"><div class="wrap">
+<div class="final">
+<div class="card"><h3>Pruébalo</h3>
+<ol class="tira"><li>Carga 27_Panel_remoto_de_ventilacion.ino</li><li>Desconecta el USB y enciende</li><li><span>Envía <kbd>A</kbd> para activar, <kbd>P</kbd> para detener</span></li></ol>
+<div style="margin-top:16px"><ul><li><kbd>F</kbd> ventilador encendido; <kbd>O</kbd> apagado; <kbd>1</kbd> alterna relevador; <kbd>H</kbd> sonido.</li></ul><p style="margin-top:10px;font-size:14px">Usa una app de terminal Bluetooth en el celular, a 9600 baudios.</p></div></div>
+<div class="card reto"><h3>Reto</h3><p>Haz que el color RGB cambie gradualmente con la temperatura.</p></div>
+</div>
+<details style="margin-top:18px"><summary>Notas técnicas para el docente</summary>
 <div class="scroll"><table><thead><tr><th>Puerto</th><th>Módulo</th><th>Placa</th><th>GPIO</th><th>Alimentación</th></tr></thead><tbody><tr><td><b style="color:var(--L1)">L1</b></td><td>Motor DC</td><td>Motor DC</td><td>17, 5, 18</td><td>V de motores</td></tr><tr><td><b style="color:var(--L2)">L2</b></td><td>Sensor de temperatura</td><td>3PIN</td><td>2</td><td>3.3V</td></tr><tr><td><b style="color:var(--L3)">L3</b></td><td>Relevador</td><td>Relevador</td><td>32</td><td>3.3V</td></tr><tr><td><b style="color:var(--L4)">L4</b></td><td>Bluetooth</td><td>Bluetooth</td><td>1, 3</td><td>5V</td></tr><tr><td><b style="color:var(--C1)">C1</b></td><td>LED RGB</td><td>RGB</td><td>14, 26, 27</td><td>Sin alimentación separada</td></tr><tr><td><b style="color:var(--C2)">C2</b></td><td>Buzzer</td><td>3PIN</td><td>4</td><td>3.3V</td></tr></tbody></table></div>
 <ul><li>GPIO2: si el módulo mantiene la señal alta, desconectar L2 para cargar el programa. No está prohibido para funcionamiento normal.</li><li>Relevador confirmado de 3.3 V: no trasladarlo a C1. Alimentar la carga con una fuente adecuada; el GPIO solo gobierna su transistor.</li><li>UART0: confirmar aislamiento del puente USB-UART; desconectar Bluetooth para cargar. Usar terminal Bluetooth a 9600. No mezclar consola USB durante funcionamiento.</li><li>Los pines corresponden a los tres canales reales de la adaptadora; comprobar qué canal es cada color. Se supone encendido en alto, como el ejemplo recibido.</li></ul>
-<p>Programa: <code>03_Proyectos_de_Integracion/27_Panel_remoto_de_ventilacion/27_Panel_remoto_de_ventilacion.ino</code></p>
+<p style="font-size:14px">Programa: 03_Proyectos_de_Integracion/27_Panel_remoto_de_ventilacion/27_Panel_remoto_de_ventilacion.ino</p>
 </details>
 <nav class="nav"><a href="practica-26.html">← Proyecto 26</a><a href="practica-28.html">Proyecto 28 →</a></nav>
 </div></section>
-</main><footer class="band pie"><div class="wrap">ROBOTEC X WORKIT · Tarjeta AT-RX22. Conexiones verificadas con los gerbers del kit; los programas están en la carpeta 03_Proyectos_de_Integracion.</div></footer></body></html>
+</main><script>{
+const mapa=document.getElementById('mapa');
+function marca(p){mapa.classList.toggle('foco',!!p);for(const s of mapa.querySelectorAll('.slot[data-p]'))s.classList.toggle('activo',s.dataset.p===p);for(const l of document.querySelectorAll('.pasos li'))l.classList.toggle('activo',l.dataset.p===p)}
+for(const el of document.querySelectorAll('.pasos li,.slot[data-p]')){
+el.addEventListener('mouseenter',()=>marca(el.dataset.p));el.addEventListener('mouseleave',()=>marca(null));
+el.addEventListener('focus',()=>marca(el.dataset.p));el.addEventListener('blur',()=>marca(null));}
+}</script><footer class="band"><div class="wrap">ROBOTEC X WORKIT · Tarjeta AT-RX22</div></footer></body></html>
