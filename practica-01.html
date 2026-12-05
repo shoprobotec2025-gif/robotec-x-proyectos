@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01 Semáforo de temperatura</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="estilos.css"></head><body>
+<header class="band top"><div class="wrap">
+<nav class="crumb"><a href="index.html">← Todos los proyectos</a><span>Proyecto 1 de 33</span></nav>
+<div class="head"><span class="num">01</span><h1>Semáforo de temperatura</h1></div>
+<p class="lead">Un semáforo que cambia de color según el calor del salón.</p>
+<div class="tags"><span class="tag n1">Básico</span><span class="tag">3 módulos</span></div>
+</div></header>
+<main>
+<section class="band"><div class="wrap montaje">
+<div><div class="mapa" role="img" aria-label="Mapa de conexiones de la tarjeta AT-RX22">
+<p class="lado">Parte trasera de la tarjeta</p>
+<div class="fila arriba"><div class="slot"><figure class="mod" style="--c:var(--C2)"><img src="assets/m/buzzer.jpg" alt="Buzzer" loading="lazy"><figcaption><b>Buzzer</b><span class="rol">Emite sonidos y tonos</span><span class="pin">C2</span></figcaption></figure><div class="cable" style="--c:var(--C2)"></div></div><div class="slot"><figure class="mod" style="--c:var(--L4)"><img src="assets/m/dht.jpg" alt="Sensor de temperatura" loading="lazy"><figcaption><b>Sensor de temperatura</b><span class="rol">Mide temperatura y humedad del ambiente</span><span class="pin">L4</span></figcaption></figure><div class="cable" style="--c:var(--L4)"></div></div><div class="slot libre"><div class="vacio">L3 libre</div><div class="cable" style="--c:var(--L3)"></div></div></div>
+<div class="placa"><div class="fila"><div class="socket on" style="--c:var(--C2)"><i></i><span>C2</span><small>3.3 V</small></div><div class="socket on" style="--c:var(--L4)"><i></i><span>L4</span><small>3.3 V y 5 V</small></div><div class="socket" style="--c:var(--L3)"><i></i><span>L3</span><small>3.3 V</small></div></div>
+<div class="logo"><span class="led"></span><span>ROBOTEC X</span><span class="sw"></span></div>
+<div class="fila"><div class="socket on" style="--c:var(--C1)"><span>C1</span><small>5 V</small><i></i></div><div class="socket" style="--c:var(--L1)"><span>L1</span><small>3.3 V</small><i></i></div><div class="socket" style="--c:var(--L2)"><span>L2</span><small>3.3 V</small><i></i></div></div></div>
+<div class="fila abajo"><div class="slot"><div class="cable" style="--c:var(--C1)"></div><figure class="mod" style="--c:var(--C1)"><img src="assets/m/rgb.jpg" alt="LED RGB" loading="lazy"><figcaption><b>LED RGB</b><span class="rol">Luz de colores: rojo, verde y azul</span><span class="pin">C1</span></figcaption></figure></div><div class="slot libre"><div class="cable" style="--c:var(--L1)"></div><div class="vacio">L1 libre</div></div><div class="slot libre"><div class="cable" style="--c:var(--L2)"></div><div class="vacio">L2 libre</div></div></div>
+<p class="lado">Parte frontal de la tarjeta (C1 · L1 · L2)</p></div></div>
+<div class="sec"><h2>Arma el circuito</h2><ol class="pasos"><li style="--c:var(--L4)"><span class="k">1</span><img src="assets/m/dht.jpg" alt="" loading="lazy"><p>Coloca la <b>placa 3PIN</b> en el <b>Sensor de temperatura</b> y conéctalo al puerto <span class="puerto">L4</span>.<span class="det">GPIO 33 · 3.3V</span></p></li><li style="--c:var(--C1)"><span class="k">2</span><img src="assets/m/rgb.jpg" alt="" loading="lazy"><p>Coloca la <b>placa RGB</b> en el <b>LED RGB</b> y conéctalo al puerto <span class="puerto">C1</span>.<span class="det">GPIO 14, 26, 27 · sin alimentación aparte</span></p></li><li style="--c:var(--C2)"><span class="k">3</span><img src="assets/m/buzzer.jpg" alt="" loading="lazy"><p>Coloca la <b>placa 3PIN</b> en el <b>Buzzer</b> y conéctalo al puerto <span class="puerto">C2</span>.<span class="det">GPIO 4 · 3.3V</span></p></li><li class="ok" style="--c:var(--blue)"><span class="k">4</span><img src="assets/placa.jpg" alt="" loading="lazy"><p>Revisa que cada cable esté en su puerto y <b>deja el botón de encendido apagado</b> mientras cargas el código por USB.</p></li></ol></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap sec">
+<h2>¿Cómo funciona?</h2>
+<p style="margin:0;max-width:70ch">Representar la temperatura mediante colores y emitir aviso desde 30 C.</p>
+<div class="flujo">
+<div class="caja"><h3>Entradas</h3><div class="chips"><span class="chip" style="--c:var(--L4)"><img src="assets/m/dht.jpg" alt="">Sensor de temperatura</span></div></div>
+<div class="flecha" aria-hidden="true">→</div>
+<div class="cerebro"><b>AT-RX22</b><span>El cerebro ESP32 lee las entradas y decide</span></div>
+<div class="flecha" aria-hidden="true">→</div>
+<div class="caja"><h3>Salidas</h3><div class="chips"><span class="chip" style="--c:var(--C1)"><img src="assets/m/rgb.jpg" alt="">LED RGB</span><span class="chip" style="--c:var(--C2)"><img src="assets/m/buzzer.jpg" alt="">Buzzer</span></div></div>
+</div></div></section>
+<section class="band" style="padding-top:0"><div class="wrap info">
+<div class="card"><h3>Pruébalo</h3><ol><li>Carga el programa <b>01_Semaforo_de_temperatura.ino</b> con la tarjeta <b>ESP32 Dev Module</b>.</li><li>Desconecta el USB y enciende la tarjeta con su botón. Nunca uses los dos a la vez.</li><li>Envía <kbd>A</kbd> por el monitor serie para activar motores, servo, relevador, láser y sonido; <kbd>P</kbd> los detiene.</li></ol></div>
+<div class="card"><h3>Controles</h3><ul><li>Observa cómo responden los módulos al cambiar lo que detectan los sensores.</li></ul></div>
+<div class="card reto"><h3>Reto</h3><p style="margin:0">Agrega un color intermedio (amarillo) entre 25 °C y 30 °C.</p></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap sec">
+<details><summary>Notas técnicas para el docente</summary>
+<div class="scroll"><table><thead><tr><th>Puerto</th><th>Módulo</th><th>Placa</th><th>GPIO</th><th>Alimentación</th></tr></thead><tbody><tr><td><b style="color:var(--L4)">L4</b></td><td>Sensor de temperatura</td><td>3PIN</td><td>33</td><td>3.3V</td></tr><tr><td><b style="color:var(--C1)">C1</b></td><td>LED RGB</td><td>RGB</td><td>14, 26, 27</td><td>Sin alimentación separada</td></tr><tr><td><b style="color:var(--C2)">C2</b></td><td>Buzzer</td><td>3PIN</td><td>4</td><td>3.3V</td></tr></tbody></table></div>
+<ul><li>Los pines corresponden a los tres canales reales de la adaptadora; comprobar qué canal es cada color. Se supone encendido en alto, como el ejemplo recibido.</li></ul>
+<p>Programa: <code>03_Proyectos_de_Integracion/01_Semaforo_de_temperatura/01_Semaforo_de_temperatura.ino</code></p>
+</details>
+<nav class="nav"><span></span><a href="practica-02.html">Proyecto 2 →</a></nav>
+</div></section>
+</main><footer class="band pie"><div class="wrap">ROBOTEC X WORKIT · Tarjeta AT-RX22. Conexiones verificadas con los gerbers del kit; los programas están en la carpeta 03_Proyectos_de_Integracion.</div></footer></body></html>
