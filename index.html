@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Proyectos ROBOTEC X</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="estilos.css"></head><body class="inicio">
+<title>Proyectos ROBOTEC X</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="estilos.css"></head><body class="espacio inicio">
 <canvas id="cielo" aria-hidden="true"></canvas><div class="nebulosa" aria-hidden="true"></div>
 <header class="band portada"><div class="wrap">
 <div class="intro"><h1>Proyectos de integración<br>ROBOTEC X</h1>
@@ -44,12 +44,6 @@ cuenta.textContent=v+(v===1?' proyecto':' proyectos');nada.hidden=v>0}
 cards.forEach((c,i)=>c.style.animationDelay=(Math.min(i,12)*0.05)+'s');
 document.getElementById('niveles').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;niv=b.dataset.n;for(const x of b.parentNode.querySelectorAll('button'))x.setAttribute('aria-pressed',String(x===b));aplicar()});
 sel.addEventListener('change',aplicar);
-const cv=document.getElementById('cielo'),cx=cv.getContext('2d'),quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;let W=0,H=0,st=[];
-function tam(){const r=devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*r;cv.height=H*r;cx.setTransform(r,0,0,r,0,0);st=Array.from({length:Math.round(W*H/2600)},()=>({x:Math.random()*W,y:Math.random()*H,z:Math.random()*0.9+0.1,t:Math.random()*6.28}))}
-function cuadro(){cx.clearRect(0,0,W,H);for(const s of st){if(!quieto){s.y+=s.z*0.35;s.x+=s.z*0.12;s.t+=0.03;if(s.y>H)s.y=0;if(s.x>W)s.x=0}const a=0.45+0.55*Math.abs(Math.sin(s.t));cx.globalAlpha=a*s.z;cx.fillStyle=s.z>0.8?'#ffe9a8':'#ffffff';cx.beginPath();cx.arc(s.x,s.y,s.z*1.7,0,6.283);cx.fill()}
-if(!quieto&&Math.random()<0.006)fug.push({x:Math.random()*W,y:Math.random()*H*0.5,v:7+Math.random()*5,l:1});
-for(const f of fug){cx.globalAlpha=f.l;cx.strokeStyle='#fff';cx.lineWidth=2;cx.beginPath();cx.moveTo(f.x,f.y);cx.lineTo(f.x-f.v*9,f.y-f.v*4);cx.stroke();f.x+=f.v;f.y+=f.v*0.45;f.l-=0.02}fug=fug.filter(f=>f.l>0);cx.globalAlpha=1;if(!quieto)requestAnimationFrame(cuadro)}
-let fug=[];tam();cuadro();addEventListener('resize',()=>{tam();if(quieto)cuadro()});
 if('IntersectionObserver' in window){document.documentElement.classList.add('js');const obs=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting){en.target.classList.add('visto');obs.unobserve(en.target)}},{threshold:.15});document.querySelectorAll('.rev').forEach((el,i)=>{el.style.setProperty('--r',(i%3*0.12)+'s');obs.observe(el)})}
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){for(const b of document.querySelectorAll('.cifras b')){const fin=+b.dataset.n;let i=0;const t=setInterval(()=>{i++;b.textContent=Math.round(fin*i/20);if(i>=20)clearInterval(t)},40)}}
-}</script><footer class="band"><div class="wrap">ROBOTEC X WORKIT · Tarjeta AT-RX22</div></footer></body></html>
+}</script><footer class="band"><div class="wrap">ROBOTEC X WORKIT · Tarjeta AT-RX22</div></footer><script src="espacio.js"></script></body></html>
