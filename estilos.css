@@ -245,3 +245,9 @@ footer{background:var(--deep);color:#cfdcff;font-size:14px}
 .espacio .vacio{border-color:rgba(255,255,255,.25);color:#b9c6f0}
 .espacio .lado{color:#9fb0e6}
 .tira li{overflow-wrap:anywhere}
+.pantalla{position:fixed;top:16px;right:16px;z-index:20;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;cursor:pointer;color:#fff;background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.25);box-shadow:0 8px 24px rgba(0,0,20,.4);transition:transform .15s,background .15s}
+.pantalla[hidden]{display:none}
+.pantalla:hover,.pantalla:focus-visible{transform:scale(1.08);background:rgba(255,255,255,.2);outline:3px solid var(--sun)}
+.pantalla svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.pantalla .cerrar,.pantalla.activa .abrir{display:none}
+.pantalla.activa .cerrar{display:inline}

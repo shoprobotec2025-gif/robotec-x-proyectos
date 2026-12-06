@@ -75,3 +75,34 @@
     addEventListener('resize', () => { tam(); if (quieto) cuadro(); });
   }
 }
+
+/* Botón de pantalla completa (también con la tecla F). */
+{
+  const b = document.getElementById('pantalla');
+  const raiz = document.documentElement;
+  const pedir = raiz.requestFullscreen || raiz.webkitRequestFullscreen;
+  const salir = document.exitFullscreen || document.webkitExitFullscreen;
+  const actual = () => document.fullscreenElement || document.webkitFullscreenElement;
+  if (b && pedir) {
+    b.hidden = false;
+    const alternar = () => {
+      try {
+        const r = actual() ? salir.call(document) : pedir.call(raiz);
+        if (r && r.catch) r.catch(() => {});
+      } catch (err) { /* el navegador no lo permite */ }
+    };
+    const pintar = () => {
+      const on = !!actual();
+      b.classList.toggle('activa', on);
+      b.setAttribute('aria-label', on ? 'Salir de pantalla completa' : 'Pantalla completa');
+      b.title = on ? 'Salir de pantalla completa (F)' : 'Pantalla completa (F)';
+    };
+    b.addEventListener('click', alternar);
+    document.addEventListener('fullscreenchange', pintar);
+    document.addEventListener('webkitfullscreenchange', pintar);
+    addEventListener('keydown', ev => {
+      if ((ev.key === 'f' || ev.key === 'F') && !ev.ctrlKey && !ev.metaKey && !ev.altKey &&
+          !/^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement?.tagName || '')) alternar();
+    });
+  }
+}
