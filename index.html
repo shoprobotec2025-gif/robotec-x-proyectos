@@ -1,16 +1,24 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Proyectos ROBOTEC X</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="estilos.css"></head><body>
-<header class="band"><div class="wrap hero">
-<div><h1>Proyectos de integración ROBOTEC X</h1>
-<p class="lead">Conecta varios módulos a la vez a la tarjeta AT-RX22 y dale vida a tus ideas.</p>
+<title>Proyectos ROBOTEC X</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="estilos.css"></head><body class="inicio">
+<canvas id="cielo" aria-hidden="true"></canvas><div class="nebulosa" aria-hidden="true"></div>
+<header class="band portada"><div class="wrap">
+<div class="intro"><h1>Proyectos de integración<br>ROBOTEC X</h1>
+<p class="lead">Conecta varios módulos a la vez a la tarjeta AT‑RX22 y dale vida a tus ideas.</p></div>
+<div class="escena"><svg viewBox="0 0 1000 520" aria-hidden="true"><path d="M170,95 C250.0,95 250.0,200 330,200" pathLength="1" style="stroke:var(--C1);animation-delay:0.30s"/><circle r="9" class="chispa" style="fill:var(--C1)" opacity="0"><set attributeName="opacity" to="1" begin="1.10s" fill="freeze"/><animateMotion dur="1.5s" begin="1.10s" repeatCount="indefinite" path="M170,95 C250.0,95 250.0,200 330,200" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/></circle><path d="M170,260 C250.0,260 250.0,260 330,260" pathLength="1" style="stroke:var(--L3);animation-delay:0.45s"/><circle r="9" class="chispa" style="fill:var(--L3)" opacity="0"><set attributeName="opacity" to="1" begin="1.25s" fill="freeze"/><animateMotion dur="1.8s" begin="1.25s" repeatCount="indefinite" path="M170,260 C250.0,260 250.0,260 330,260" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/></circle><path d="M170,425 C250.0,425 250.0,320 330,320" pathLength="1" style="stroke:var(--L4);animation-delay:0.60s"/><circle r="9" class="chispa" style="fill:var(--L4)" opacity="0"><set attributeName="opacity" to="1" begin="1.40s" fill="freeze"/><animateMotion dur="2.1s" begin="1.40s" repeatCount="indefinite" path="M170,425 C250.0,425 250.0,320 330,320" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/></circle><path d="M830,95 C750.0,95 750.0,200 670,200" pathLength="1" style="stroke:var(--L2);animation-delay:0.75s"/><circle r="9" class="chispa" style="fill:var(--L2)" opacity="0"><set attributeName="opacity" to="1" begin="1.55s" fill="freeze"/><animateMotion dur="1.5s" begin="1.55s" repeatCount="indefinite" path="M830,95 C750.0,95 750.0,200 670,200" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/></circle><path d="M830,260 C750.0,260 750.0,260 670,260" pathLength="1" style="stroke:var(--L1);animation-delay:0.90s"/><circle r="9" class="chispa" style="fill:var(--L1)" opacity="0"><set attributeName="opacity" to="1" begin="1.70s" fill="freeze"/><animateMotion dur="1.8s" begin="1.70s" repeatCount="indefinite" path="M830,260 C750.0,260 750.0,260 670,260" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/></circle><path d="M830,425 C750.0,425 750.0,320 670,320" pathLength="1" style="stroke:var(--C2);animation-delay:1.05s"/><circle r="9" class="chispa" style="fill:var(--C2)" opacity="0"><set attributeName="opacity" to="1" begin="1.85s" fill="freeze"/><animateMotion dur="2.1s" begin="1.85s" repeatCount="indefinite" path="M830,425 C750.0,425 750.0,320 670,320" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/></circle></svg><img class="tarjeta" src="assets/placa.png" alt="Tarjeta AT-RX22"><div class="burbuja" style="left:1.5%;top:3.85%;--c:var(--C1);--d:0.30s;--f:3.0s"><img src="assets/m/ultra.jpg" alt="Sensor ultrasónico"><i>C1</i></div><div class="burbuja" style="left:1.5%;top:35.58%;--c:var(--L3);--d:0.45s;--f:3.7s"><img src="assets/m/joy.jpg" alt="Joystick"><i>L3</i></div><div class="burbuja" style="left:1.5%;top:67.31%;--c:var(--L4);--d:0.60s;--f:4.4s"><img src="assets/m/lcd.jpg" alt="Pantalla LCD"><i>L4</i></div><div class="burbuja" style="left:83.5%;top:3.85%;--c:var(--L2);--d:0.75s;--f:3.0s"><img src="assets/m/rgb.jpg" alt="LED RGB"><i>L2</i></div><div class="burbuja" style="left:83.5%;top:35.58%;--c:var(--L1);--d:0.90s;--f:3.7s"><img src="assets/m/motor.jpg" alt="Motor DC"><i>L1</i></div><div class="burbuja" style="left:83.5%;top:67.31%;--c:var(--C2);--d:1.05s;--f:4.4s"><img src="assets/m/buzzer.jpg" alt="Buzzer"><i>C2</i></div></div>
 <div class="cifras"><div><b data-n="33">33</b>proyectos</div><div><b data-n="20">20</b>módulos</div><div><b data-n="6">6</b>puertos</div></div>
-<a class="btn" href="#proyectos">Ver proyectos ↓</a></div>
-<div class="foto"><img src="assets/placa.png" alt="Tarjeta AT-RX22"></div>
+<p class="centro"><a class="btn" href="#proyectos">Ver proyectos ↓</a></p>
 </div></header>
+<section class="band"><div class="wrap">
+<h2 class="centro rev">Así de fácil</h2>
+<div class="como">
+<div class="paso rev" style="--c:var(--C1)"><span>1</span><h3>Elige</h3><p>Escoge un proyecto según tu nivel o el módulo que quieras usar.</p></div>
+<div class="paso rev" style="--c:var(--L3)"><span>2</span><h3>Conecta</h3><p>Sigue el mapa: cada cable de color va a su puerto.</p></div>
+<div class="paso rev" style="--c:var(--C2)"><span>3</span><h3>Programa</h3><p>Carga el código, enciende la tarjeta y cumple el reto.</p></div>
+</div></div></section>
 <main>
-<section class="band azul" id="proyectos"><div class="wrap">
-<h2>Elige un proyecto</h2>
+<section class="band" id="proyectos"><div class="wrap">
+<h2 class="centro">Elige un proyecto</h2>
 <div class="barra" id="niveles">
 <button type="button" id="n-todos" data-n="" aria-pressed="true">Todos</button>
 <button type="button" id="n-n1" data-n="n1" aria-pressed="false">Básico</button>
@@ -23,9 +31,9 @@
 <p class="vacio-grid" id="nada" hidden>Ningún proyecto coincide. Prueba con otro filtro.</p>
 </div></section>
 <section class="band"><div class="wrap">
-<h2>Los 6 puertos</h2>
-<p class="sub">Cada puerto tiene sus propias señales. Por eso cada proyecto indica dónde va cada módulo.</p>
-<div class="puertos"><p class="fila-lbl">Parte trasera</p><div class="pt" style="--c:var(--C2)"><h3>C2<small>3.3 V</small></h3><p>Motor DC, o 3PIN y relevador cuando no hay motor</p></div><div class="pt" style="--c:var(--L4)"><h3>L4<small>3.3 V y 5 V</small></h3><p>Pantalla LCD, Bluetooth, 3PIN o relevador</p></div><div class="pt" style="--c:var(--L3)"><h3>L3<small>3.3 V</small></h3><p>Potenciómetro, joystick y sensores 4PIN</p></div><p class="fila-lbl">Parte frontal</p><div class="pt" style="--c:var(--C1)"><h3>C1<small>5 V</small></h3><p>Módulos de 5 V: servo, ultrasónico, PIR, humo, matriz, 7 segmentos, motor a pasos</p></div><div class="pt" style="--c:var(--L1)"><h3>L1<small>3.3 V</small></h3><p>Motor DC, o una placa 3PIN cuando no hay motor</p></div><div class="pt" style="--c:var(--L2)"><h3>L2<small>3.3 V</small></h3><p>3PIN, 4PIN, LED RGB o relevador</p></div></div>
+<h2 class="centro rev">Los 6 puertos</h2>
+<p class="sub centro rev">Cada puerto tiene sus propias señales. Por eso cada proyecto indica dónde va cada módulo.</p>
+<div class="puertos"><p class="fila-lbl">Parte trasera</p><div class="pt rev" style="--c:var(--C2)"><h3>C2<small>3.3 V</small></h3><p>Motor DC, o 3PIN y relevador cuando no hay motor</p></div><div class="pt rev" style="--c:var(--L4)"><h3>L4<small>3.3 V y 5 V</small></h3><p>Pantalla LCD, Bluetooth, 3PIN o relevador</p></div><div class="pt rev" style="--c:var(--L3)"><h3>L3<small>3.3 V</small></h3><p>Potenciómetro, joystick y sensores 4PIN</p></div><p class="fila-lbl">Parte frontal</p><div class="pt rev" style="--c:var(--C1)"><h3>C1<small>5 V</small></h3><p>Módulos de 5 V: servo, ultrasónico, PIR, humo, matriz, 7 segmentos, motor a pasos</p></div><div class="pt rev" style="--c:var(--L1)"><h3>L1<small>3.3 V</small></h3><p>Motor DC, o una placa 3PIN cuando no hay motor</p></div><div class="pt rev" style="--c:var(--L2)"><h3>L2<small>3.3 V</small></h3><p>3PIN, 4PIN, LED RGB o relevador</p></div></div>
 </div></section>
 </main>
 <script>{
@@ -36,5 +44,12 @@ cuenta.textContent=v+(v===1?' proyecto':' proyectos');nada.hidden=v>0}
 cards.forEach((c,i)=>c.style.animationDelay=(Math.min(i,12)*0.05)+'s');
 document.getElementById('niveles').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;niv=b.dataset.n;for(const x of b.parentNode.querySelectorAll('button'))x.setAttribute('aria-pressed',String(x===b));aplicar()});
 sel.addEventListener('change',aplicar);
+const cv=document.getElementById('cielo'),cx=cv.getContext('2d'),quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;let W=0,H=0,st=[];
+function tam(){const r=devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*r;cv.height=H*r;cx.setTransform(r,0,0,r,0,0);st=Array.from({length:Math.round(W*H/2600)},()=>({x:Math.random()*W,y:Math.random()*H,z:Math.random()*0.9+0.1,t:Math.random()*6.28}))}
+function cuadro(){cx.clearRect(0,0,W,H);for(const s of st){if(!quieto){s.y+=s.z*0.35;s.x+=s.z*0.12;s.t+=0.03;if(s.y>H)s.y=0;if(s.x>W)s.x=0}const a=0.45+0.55*Math.abs(Math.sin(s.t));cx.globalAlpha=a*s.z;cx.fillStyle=s.z>0.8?'#ffe9a8':'#ffffff';cx.beginPath();cx.arc(s.x,s.y,s.z*1.7,0,6.283);cx.fill()}
+if(!quieto&&Math.random()<0.006)fug.push({x:Math.random()*W,y:Math.random()*H*0.5,v:7+Math.random()*5,l:1});
+for(const f of fug){cx.globalAlpha=f.l;cx.strokeStyle='#fff';cx.lineWidth=2;cx.beginPath();cx.moveTo(f.x,f.y);cx.lineTo(f.x-f.v*9,f.y-f.v*4);cx.stroke();f.x+=f.v;f.y+=f.v*0.45;f.l-=0.02}fug=fug.filter(f=>f.l>0);cx.globalAlpha=1;if(!quieto)requestAnimationFrame(cuadro)}
+let fug=[];tam();cuadro();addEventListener('resize',()=>{tam();if(quieto)cuadro()});
+if('IntersectionObserver' in window){document.documentElement.classList.add('js');const obs=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting){en.target.classList.add('visto');obs.unobserve(en.target)}},{threshold:.15});document.querySelectorAll('.rev').forEach((el,i)=>{el.style.setProperty('--r',(i%3*0.12)+'s');obs.observe(el)})}
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){for(const b of document.querySelectorAll('.cifras b')){const fin=+b.dataset.n;let i=0;const t=setInterval(()=>{i++;b.textContent=Math.round(fin*i/20);if(i>=20)clearInterval(t)},40)}}
 }</script><footer class="band"><div class="wrap">ROBOTEC X WORKIT · Tarjeta AT-RX22</div></footer></body></html>
